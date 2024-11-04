@@ -13,7 +13,7 @@ Welcome to Audiencias Latinoamérica, the leading source of primary data from ma
 
 We cover over 12.3 million Pay TV households and more than 48 million streaming service households, offering comprehensive insights into media consumption across various platforms.
 
-## Index:
+## Index
 
 - Ingestion Processes
 - Sensitive Data Anonymization Processes
