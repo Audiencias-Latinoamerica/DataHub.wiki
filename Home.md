@@ -13,6 +13,21 @@ Welcome to Audiencias Latinoamérica, the leading source of primary data from ma
 
 We cover over 12.3 million Pay TV households and more than 48 million streaming service households, offering comprehensive insights into media consumption across various platforms.
 
+## Our Data Sources
+
+- **Analysis 360°**: Complete view of household consumption on multiple screens.
+- **Experience**: Team with extensive experience in audience measurement.
+- **Innovative Methodologies**: Using advanced technology for high-quality service.
+
+## Analysis Variables
+
+- **Signal Grids and Premium Packages**: Available channel lineups and premium content.
+- **On-Demand Catalog**: Movies and series available for streaming.
+- **Rating and Metrics**: Ratings, streams, share, frequency.
+- **Ad Monitoring**: Tracking advertising spots.
+- **Advertising Evaluation**: Pre and post campaign analysis.
+- **Reach and Viewing Time**: Audience reach and viewing duration.
+
 ## Index
 
 - Ingestion Processes
