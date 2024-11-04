@@ -1,5 +1,3 @@
----
-
 ## ¡sEGUINOS EN NUESTRAS REDES!
 - [Sitio Web](https://audiencias-la.com/)
 - [Twitter](https://twitter.com/AudienciasLA)
