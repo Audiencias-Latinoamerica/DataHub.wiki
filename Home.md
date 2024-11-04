@@ -5,32 +5,23 @@
   margin=0>
 </p>
 
-# Audiencias Latinoamérica
+### Audiencias Latinoamérica
 
-Welcome to Audiencias Latinoamérica, the leading source of primary data from major streaming platforms and Pay TV providers across Latin America.
+Les damos la bienvenida al DataHub de Audiencias Latinoamérica. Este recurso está diseñado para proporcionarles toda la información técnica necesaria para la ingesta y el consumo de datos dentro de nuestro ecosistema.
 
-## About Us
+### Socios
+Apreciamos la precisión y calidad de los datos que nos proporcionan. Aquí encontrarán directrices detalladas sobre cómo se gestionan estos datos desde su recepción hasta su almacenamiento.
 
-We cover over 12.3 million Pay TV households and more than 48 million streaming service households, offering comprehensive insights into media consumption across various platforms.
+- **Procesos de Ingesta de Datos:** Procedimientos para la recolección, validación y procesamiento de datos.
+- **Anonimización de Datos Sensibles:** Técnicas implementadas para garantizar la privacidad y seguridad de la información.
+- **Estándares de Calidad de Datos:** Criterios y metodologías para asegurar la exactitud y consistencia de los datos entregados.
 
-## Our Data Sources
+### Proveedores y Clientes
+Entendemos la importancia de contar con datos precisos y accesibles para sus análisis. En este DataHub, les proporcionamos la información técnica necesaria para acceder y utilizar los datos que les proporcionamos.
 
-- **Analysis 360°**: Complete view of household consumption on multiple screens.
-- **Experience**: Team with extensive experience in audience measurement.
-- **Innovative Methodologies**: Using advanced technology for high-quality service.
+- **Distribución de Datos:** Herramientas y métodos para la entrega eficiente y segura de datos.
+- **Tablas y Esquemas:** Descripción técnica de las estructuras y esquemas de nuestras bases de datos.
+- **Análisis de Datos:** Herramientas y Contácto.
 
-## Analysis Variables
-
-- **Signal Grids and Premium Packages**: Available channel lineups and premium content.
-- **On-Demand Catalog**: Movies and series available for streaming.
-- **Rating and Metrics**: Ratings, streams, share, frequency.
-- **Ad Monitoring**: Tracking advertising spots.
-- **Advertising Evaluation**: Pre and post campaign analysis.
-- **Reach and Viewing Time**: Audience reach and viewing duration.
-
-## Index
-
-- Ingestion Processes
-- Sensitive Data Anonymization Processes
-- Tables and Schemas
-- Data Distribution
+### Nuestro Compromiso
+Nuestro compromiso es garantizar una colaboración eficiente y segura. Si tienen alguna pregunta o necesitan asistencia adicional, no duden en consultar las secciones correspondientes de esta wiki o contactarnos directamente.
