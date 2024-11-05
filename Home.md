@@ -5,7 +5,7 @@
   margin=0>
 </p>
 
-## Audiencias Latinoamérica
+# Audiencias Latinoamérica
 
 Les damos la bienvenida al DataHub de Audiencias Latinoamérica. Este recurso está diseñado para proporcionarles toda la información técnica necesaria para la ingesta y el consumo de datos dentro de nuestro ecosistema.
 
