@@ -19,9 +19,8 @@ Apreciamos la precisión y calidad de los datos que nos proporcionan. Aquí enco
 ## Proveedores y Clientes
 Entendemos la importancia de contar con datos precisos y accesibles para sus análisis. En este DataHub, les proporcionamos la información técnica necesaria para acceder y utilizar los datos que les proporcionamos.
 
-- **Distribución de Datos:** Herramientas y métodos para la entrega eficiente y segura de datos.
+- **Análisis y Distribución de Datos:** Herramientas y métodos para la entrega eficiente y segura de datos.
 - **Tablas y Esquemas:** Descripción técnica de las estructuras y esquemas de nuestras bases de datos.
-- **Análisis de Datos:** Herramientas y Contácto.
 
 ## Nuestro Compromiso
 Nuestro compromiso es garantizar una colaboración eficiente y segura. Si tienen alguna pregunta o necesitan asistencia adicional, no duden en consultar las secciones correspondientes de esta wiki o contactarnos directamente.
