@@ -13,10 +13,10 @@ En Audiencias Latinoamérica, hemos desarrollado una API dedicada a la anonimiza
 **Response**
 ```
 {
-   "value":"606dd6a3e8fcfb216b0bbad0a8c9cef5",
-   "partner":"audiencias",
-   "type":"email",
-   "date":"2024-11-01T00:00:00Z"
+  "value": "606dd6a3e8fcfb216b0bbad0a8c9cef5",
+  "partner": "audiencias",
+  "type": "email",
+  "datetime": "2024-11-01T09:25:48.591106"
 }
 ```
 
