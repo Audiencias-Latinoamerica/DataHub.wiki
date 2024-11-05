@@ -7,7 +7,7 @@ En Audiencias Latinoamérica, hemos desarrollado una API dedicada a la anonimiza
 - **partner:** Identificador del partner que envía los datos.
 - **value:** Valor del dato a anonimizar.
 
-## Ejemplo de Uso
+## Uso
 **Request** `https://api.audiencias-la.com/obfuscate?type=email&partner=audiencias&value=johndoe@example.com`
 
 **Response**
