@@ -23,4 +23,8 @@ Entendemos la importancia de contar con datos precisos y accesibles para sus an�
 - **Tablas y Esquemas:** Descripción técnica de las estructuras y esquemas de nuestras bases de datos.
 
 ## Nuestro Compromiso
-Nuestro compromiso es garantizar una colaboración eficiente y segura. Si tienen alguna pregunta o necesitan asistencia adicional, no duden en consultar las secciones correspondientes de esta wiki o contactarnos directamente.
+Garantizar una colaboración eficiente y segura. Si tienen alguna pregunta o necesitan asistencia adicional, no duden en consultar las secciones correspondientes o contactarnos directamente.
+
+## Contáctos
+jm@audiencias-la.com
+nw@audiencias-la.com
