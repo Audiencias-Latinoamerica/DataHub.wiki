@@ -9,7 +9,7 @@
 
 Les damos la bienvenida al DataHub de Audiencias Latinoamérica. Este recurso está diseñado para proporcionarles toda la información técnica necesaria para la ingesta y el consumo de datos dentro de nuestro ecosistema.
 
-# Socios
+## Socios
 Apreciamos la precisión y calidad de los datos que nos proporcionan. Aquí encontrarán directrices detalladas sobre cómo se gestionan estos datos desde su recepción hasta su almacenamiento.
 
 - **Procesos de Ingesta de Datos:** Procedimientos para la recolección, validación y procesamiento de datos.
