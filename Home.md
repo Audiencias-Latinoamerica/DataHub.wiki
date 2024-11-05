@@ -16,7 +16,7 @@ Apreciamos la precisión y calidad de los datos que nos proporcionan. Aquí enco
 - **Anonimización de Datos Sensibles:** Técnicas implementadas para garantizar la privacidad y seguridad de la información.
 - **Estándares de Calidad de Datos:** Criterios y metodologías para asegurar la exactitud y consistencia de los datos entregados.
 
-## Proveedores y Clientes
+## Proveedores
 Entendemos la importancia de contar con datos precisos y accesibles para sus análisis. En este DataHub, les proporcionamos la información técnica necesaria para acceder y utilizar los datos que les proporcionamos.
 
 - **Análisis y Distribución de Datos:** Herramientas y métodos para la entrega eficiente y segura de datos.
