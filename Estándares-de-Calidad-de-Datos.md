@@ -11,53 +11,43 @@ Para mantener la integridad de los datos y asegurar su calidad, es fundamental c
 Todos los datos deben cumplir con los esquemas predeterminados, los cuales incluyen:
 - Tipos de datos (e.g., enteros, cadenas, fechas)
 - Restricciones (e.g., valores mínimos y máximos, formatos)
-- Relaciones entre entidades (e.g., llaves foráneas)
+
+[Tablas y Esquemas](https://github.com/Audiencias-Latinoamerica/DataHub/wiki/Tablas-y-Esquemas)
 
 ### 2.2. Validación de Datos
 
-Se deben implementar procesos de validación para asegurar que todos los datos ingresados cumplen con los esquemas definidos. Estas validaciones deben realizarse en:
-- Puntos de entrada de datos (e.g., formularios, APIs)
+Audiencias Latinoamérica debe implementar procesos de validación para asegurar que todos los datos ingresados cumplen con los esquemas definidos. Estas validaciones deben realizarse en:
+- Puntos de entrada de datos (e.g., S3, APIs)
 - Procesos de importación de datos
 
 ## 3. Tiempos de Entrega
 
 ### 3.1. Plazos Establecidos
 
-Todos los proyectos y operaciones deben cumplir con los plazos de entrega establecidos para asegurar la disponibilidad y precisión de los datos. Esto incluye:
-- Fechas límite para la recolección y procesamiento de datos
-- Fechas de entrega para informes y análisis de datos
+Todos las operaciones deben cumplir con los plazos de entrega establecidos para asegurar la disponibilidad y precisión de los datos. Esto incluye:
+- Fechas límite para la recolección
+- Fechas de exportación
 
 ### 3.2. Monitoreo y Reporte
 
-Se deben implementar sistemas de monitoreo para rastrear el progreso en relación con los tiempos de entrega. Reportes regulares deben ser generados para identificar y resolver posibles retrasos.
+Audiencias Latinoamérica dispone de sistemas de monitoreo para rastrear el progreso en relación con los tiempos de entrega. Alertas para detectar faltas de datos y reportes para identificar y resolver posibles retrasos.
 
 ## 4. Acuerdos de Nivel de Servicio (SLA)
 
 ### 4.1. Definición de SLA
 
-Los SLA deben ser definidos claramente para cada servicio relacionado con datos, incluyendo:
-- Tiempo de respuesta a solicitudes de datos
-- Disponibilidad del sistema y tiempos de inactividad permitidos
-- Resolución de incidentes y errores
-
-### 4.2. Monitoreo del Cumplimiento
-
-Se deben utilizar herramientas de monitoreo para asegurar el cumplimiento de los SLA. Esto incluye:
-- Alertas para tiempos de respuesta y disponibilidad
-- Evaluaciones periódicas del desempeño
+------------> <------------
 
 ## 5. Mantenimiento de la Integridad de Datos
 
 ### 5.1. Auditorías de Calidad
 
-Realizar auditorías regulares para evaluar la calidad de los datos y el cumplimiento de los estándares establecidos. 
+Audiencias Latinoamérica realiza auditorías regulares para evaluar la calidad de los datos y el cumplimiento de los estándares establecidos. 
 
 ### 5.2. Plan de Recuperación de Datos
 
-Desarrollar y mantener un plan de recuperación de datos para casos de pérdida o corrupción de datos. Esto incluye:
+En caso de perdida o corrupción de datos se debe desarrollar y mantener un plan de recuperación. 
+
+Esto incluye:
 - Procedimientos de respaldo
 - Estrategias de recuperación
-
-## 6. Conclusión
-
-El cumplimiento con los esquemas, los tiempos de entrega y los SLA es crucial para mantener la integridad y calidad de los datos. Siguiendo estos estándares y procedimientos, se puede asegurar que los datos sean precisos, disponibles y fiables.
