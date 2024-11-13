@@ -42,7 +42,7 @@
 | ISO_COUNTRY             | Código ISO del país.                                                            | String   | `false`      |
 
 
-## Usuarios
+## Users
 
 | **Nombre del Campo** | **Descripción**                                                                 |**Tipo** |**Nullable**|
 |----------------------|---------------------------------------------------------------------------------|---------|------------|
