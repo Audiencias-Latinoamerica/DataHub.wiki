@@ -55,3 +55,10 @@
 | CITY                 | Ciudad.                                                                         | String  | `true`     |
 | EMAIL                | Dirección de correo electrónico anonimizado.                                    | String  | `true`     |
 
+## Devices
+
+| **Nombre del Campo** | **Descripción**                                                                 |**Tipo** |**Nullable**|
+|----------------------|---------------------------------------------------------------------------------|---------|------------|
+| SLUG_DEVICES         | Dispositivos asociados al cliente.                                              | String  | `false`    |
+| DEVICE               | Nombre del Dispositivo.                                                         | String  | `true`     |
+
