@@ -1,4 +1,4 @@
-# Tablas
+# TablasTablas y Esquemas
 
 En este documento, encontrarás los esquemas y las definiciones estandarizadas de las tablas utilizadas. Esta información te permitirá comprender mejor la estructura de nuestra base de datos y cómo se organizan los datos.
 
