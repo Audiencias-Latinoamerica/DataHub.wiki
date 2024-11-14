@@ -1,5 +1,7 @@
 # Tablas
 
+En este documento, encontrarás los esquemas y las definiciones estandarizadas de las tablas utilizadas. Esta información te permitirá comprender mejor la estructura de nuestra base de datos y cómo se organizan los datos.
+
 ## Activity
 
 |**Nombre del Campo**|	**Descripción**                                                                 |**Tipo**  |**Nullable**|
@@ -28,7 +30,6 @@
 | MARKETABLE           | Indicador el canale es comercializable.                                         | Boolean | `true`     |
 | PACKAGE              | Paquete asociado al canal y el PARTNER.                                         | String  | `true`     |
 
-
 ## EPG
 
 | **Nombre del Campo**    | **Descripción**                                                                 | **Tipo** | **Nullable** |
@@ -40,7 +41,6 @@
 | DATE                    | Fecha asociada con el registro del programa.                                    | Date     | `false`      |
 | PARTNER                 | Identificador del socio asociado, indica el nombre del Partner (e.g., `Sky Br`) | String   | `false`      |
 | ISO_COUNTRY             | Código ISO del país.                                                            | String   | `false`      |
-
 
 ## Users
 
@@ -62,3 +62,25 @@
 | SLUG_DEVICES         | Dispositivos asociados al cliente.                                              | String  | `false`    |
 | DEVICE               | Nombre del Dispositivo.                                                         | String  | `true`     |
 
+## Content
+
+| **Nombre del Campo**   | **Descripción**                                         | **Tipo** | **Nullable** |
+|------------------------|---------------------------------------------------------|----------|--------------|
+| UID                    | Identificador único del contenido de BB Media           | String   | `false`|
+| CONTENT_ID             | Identificador único del contenido                       | String   | `false`|
+| TITLE                  | Título del contenido                                    | String   | `false`|
+| EPISODE_TITLE          | Título del episodio                                     | String   | `true`|
+| TYPE                   | Tipo de contenido (película, serie, etc.)               | String   | `false`|
+| DIRECTORS              | Directores del contenido                                | String   | `true`|
+| DURATION               | Duración del contenido en minutos                       | Integer  | `true`|
+| GENRES                 | Géneros del contenido                                   | String   | `true`|
+| IMAGE                  | URL de la imagen del contenido                          | String   | `true`|
+| PRIMARY_GENRE          | Género principal del contenido                          | String   | `true`|
+| COMPANIES              | Compañías involucradas en la producción del contenido   | String   | `true`|
+| PRIMARY_COMPANY        | Compañía principal de producción del contenido          | String   | `true`|
+| COUNTRIES              | Países de origen del contenido                          | String   | `true`|
+| PRIMARY_COUNTRY        | País principal de origen del contenido                  | String   | `true`|
+| EPISODE_NUMBER         | Número del episodio                                     | Integer  | `true`|
+| SEASON_NUMNBER         | Número de la temporada                                  | Integer  | `true`|
+| YEAR                   | Año de lanzamiento del contenido                        | Integer  | `true`|
+| LANGUAJES              | Idiomas disponibles del contenido                       | String   | `true`|
