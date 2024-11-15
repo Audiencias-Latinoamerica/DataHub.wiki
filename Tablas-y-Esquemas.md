@@ -49,7 +49,7 @@ En este documento, encontrarás los esquemas y las definiciones estandarizadas d
 | CUSTOMER_ID          | Identificador único del cliente.                                                | String  | `true`     |
 | SLUG_DEVICES         | Dispositivos asociados al cliente.                                              | String  | `true`     |
 | CARD_ID              | Identificador único para cada tarjeta o perfil asociado con el cliente.         | String  | `false`    |
-| PARTNER              | Identificador del socio asociado, indica el nombre del Partner (e.g., `Sky Br`) | VARCHAR | `true`     |
+| PARTNER              | Identificador del socio asociado, indica el nombre del Partner (e.g., `Sky Br`) | String  | `true`     |
 | ISO_COUNTRY          | Código ISO del país.                                                            | String  | `false`    |
 | ZONE                 | Zona.                                                                           | String  | `true`     |
 | CITY                 | Ciudad.                                                                         | String  | `true`     |
