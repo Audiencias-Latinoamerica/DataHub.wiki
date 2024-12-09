@@ -6,4 +6,4 @@
 
 **[🌎 Audiencias Latinoamérica](https://audiencias-la.com/)**
 
-**[🧑‍💻 API](https://api.audiencias-las.com)**
+**[🧑‍💻 API](https://api.audiencias-la.com)**
