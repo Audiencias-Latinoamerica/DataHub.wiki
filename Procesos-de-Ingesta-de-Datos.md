@@ -91,3 +91,9 @@ Nuestro Proceso de Ingesta permite configurar y consumir cualquier tipo de forma
 Si utilizas NPAW, la integración de los datos de Activity se realizará de manera casi inmediata. Hemos consolidado una integración que nos permite recibir los datos directamente en nuestro entorno.
 
 `Validar si todos los datos necesarios se pueden obtener con este método.`
+
+### Tiempos de integración:
+1 a 2 días
+
+### Tiempos de lanzamiento:
+1 semana
