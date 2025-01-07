@@ -85,3 +85,9 @@ Nuestro Proceso de Ingesta permite configurar y consumir cualquier tipo de forma
 | GENRES                 | Géneros del contenido                                   | String   | `true`|
 | EPISODE_NUMBER         | Número del episodio                                     | Integer  | `true`|
 | SEASON_NUMNBER         | Número de la temporada                                  | Integer  | `true`|
+
+## NPAW
+
+Si utilizas NPAW, la integración de los datos de Activity se realizará de manera casi inmediata. Hemos consolidado una integración que nos permite recibir los datos directamente en nuestro entorno.
+
+`Validar si todos los datos necesarios se pueden obtener con este método.`
