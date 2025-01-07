@@ -36,7 +36,7 @@ Audiencias Latinoamérica dispone de sistemas de monitoreo para rastrear el prog
 
 ### 4.1. Definición de SLA
 
-------------> <------------
+El cumplimiento del SLA está definido en el acuerdo entre el Socio y Audiencias Latinoamérica.
 
 ## 5. Mantenimiento de la Integridad de Datos
 
