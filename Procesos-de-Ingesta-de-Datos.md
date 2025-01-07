@@ -6,7 +6,7 @@ Nuestro Proceso de Ingesta permite configurar y consumir cualquier tipo de forma
   - .csv
   - .tsv
   - .parquet
-- Utilizar los esquemas propuestos [Ver aquí](#esquemas_de_datos_requeridos).
+- Utilizar los esquemas propuestos [Ver aquí](#esquemas-de-datos-requeridos).
 
 `Cumplir con estos puntos minimiza el tiempo de integración.`
 
