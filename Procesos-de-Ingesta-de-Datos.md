@@ -64,6 +64,8 @@ Nuestro Proceso de Ingesta permite configurar y consumir cualquier tipo de forma
 | ZONE                 | Zona.                                                                           | String  | `true`     |
 | CITY                 | Ciudad.                                                                         | String  | `true`     |
 | EMAIL                | Dirección de correo electrónico anonimizado. Algoritmo md5                      | String  | `true`     |
+| PACKAGE              | Paquete asociado al cliente del PARTNER.                                        | String  | `true`     |
+| IP                   | Para determinar la ZONA en caso de no tenerla                                   | String  | `true`     |
 
 ### Devices
 
