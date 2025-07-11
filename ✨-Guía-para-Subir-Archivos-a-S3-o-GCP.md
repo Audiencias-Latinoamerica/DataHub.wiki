@@ -1,7 +1,3 @@
-# ✨ Guía para Subir Archivos a S3 o GCP
-
----
-
 ## 🌩️ S3 (AWS Or DigitalOcean Spaces)
 
 ### A. Subir desde Consola (CLI)
